@@ -1,0 +1,14 @@
+
+{
+  "name": "Calcolo Locazione",
+  "short_name": "Locazione",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "description": "Calcolo rata o imponibile della locazione operativa",
+  "icons": [{
+    "src": "icon.png",
+    "sizes": "192x192",
+    "type": "image/png"
+  }]
+}
